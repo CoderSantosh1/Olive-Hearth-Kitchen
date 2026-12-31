@@ -1,0 +1,84 @@
+{
+  "key": "OliveHearthSignatures1",
+  "sectionType": "Showcase",
+  "folder": "showcase",
+  "name": "OliveHearthSignatures1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "autoPlayMs",
+    "controls",
+    "hoverAltSuffix",
+    "items"
+  ],
+  "defaultContent": {
+    "sectionId": "signature-dishes",
+    "eyebrow": "FROM OUR KITCHEN",
+    "title": "SIGNATURE DISHES",
+    "autoPlayMs": 2800,
+    "controls": {
+      "prevAriaLabel": "Previous dish",
+      "nextAriaLabel": "Next dish"
+    },
+    "hoverAltSuffix": "served at the table",
+    "items": [
+      {
+        "id": "wood-fired-pizza",
+        "name": "Wood-Fired Margherita",
+        "subtitle": "San Marzano tomato, fresh mozzarella and basil",
+        "course": "Wood Oven",
+        "image": "assets/images/dish-pizza.webp",
+        "hoverImage": "assets/images/dish-pizza-hover.webp"
+      },
+      {
+        "id": "saffron-tagliatelle",
+        "name": "Saffron Tagliatelle",
+        "subtitle": "Hand-cut ribbons with crisp pancetta",
+        "course": "Fresh Pasta",
+        "image": "assets/images/dish-pasta.webp",
+        "hoverImage": "assets/images/dish-pasta-hover.webp"
+      },
+      {
+        "id": "charred-salmon",
+        "name": "Charred Atlantic Salmon",
+        "subtitle": "Crisp skin, seasonal greens and lemon butter",
+        "course": "From the Grill",
+        "image": "assets/images/dish-salmon.webp",
+        "hoverImage": "assets/images/dish-salmon-hover.webp"
+      },
+      {
+        "id": "flame-grilled-steak",
+        "name": "Flame-Grilled Sirloin",
+        "subtitle": "Sliced to share with herb butter",
+        "course": "From the Grill",
+        "image": "assets/images/dish-steak.webp",
+        "hoverImage": "assets/images/dish-steak-hover.webp"
+      },
+      {
+        "id": "wild-mushroom-risotto",
+        "name": "Wild Mushroom Risotto",
+        "subtitle": "Creamy arborio rice, parmesan and thyme",
+        "course": "Chef Special",
+        "image": "assets/images/dish-risotto.webp",
+        "hoverImage": "assets/images/dish-risotto-hover.webp"
+      },
+      {
+        "id": "garden-burrata",
+        "name": "Garden Burrata",
+        "subtitle": "Creamy burrata, heirloom tomatoes and basil oil",
+        "course": "Starters",
+        "image": "assets/images/dish-burrata.webp",
+        "hoverImage": "assets/images/dish-burrata-hover.webp"
+      },
+      {
+        "id": "dark-chocolate-torte",
+        "name": "Dark Chocolate Torte",
+        "subtitle": "Warm centre, sea salt and berries",
+        "course": "Desserts",
+        "image": "assets/images/dish-chocolate.webp",
+        "hoverImage": "assets/images/dish-chocolate-hover.webp"
+      }
+    ]
+  }
+}

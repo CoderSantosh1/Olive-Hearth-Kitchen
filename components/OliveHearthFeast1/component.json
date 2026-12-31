@@ -1,0 +1,27 @@
+{
+  "key": "OliveHearthFeast1",
+  "sectionType": "Banner",
+  "folder": "banner",
+  "name": "OliveHearthFeast1",
+  "editorFields": [
+    "sectionId",
+    "title",
+    "tagline",
+    "zoomScale",
+    "image",
+    "imageAlt",
+    "cta"
+  ],
+  "defaultContent": {
+    "sectionId": "chefs-table",
+    "title": "CHEF'S TABLE",
+    "tagline": "Private Feasts & Celebrations",
+    "zoomScale": 2.4,
+    "image": "assets/images/chefs-table.webp",
+    "imageAlt": "Long candle-lit dining table set for a private feast",
+    "cta": {
+      "label": "BOOK THE TABLE",
+      "href": "#contact"
+    }
+  }
+}

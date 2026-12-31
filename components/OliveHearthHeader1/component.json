@@ -1,0 +1,75 @@
+{
+  "key": "OliveHearthHeader1",
+  "sectionType": "Header",
+  "folder": "header",
+  "name": "OliveHearthHeader1",
+  "editorFields": [
+    "logoImage",
+    "logoAlt",
+    "homeHref",
+    "contactCta",
+    "navLinks"
+  ],
+  "defaultContent": {
+    "logo": "assets/images/olive-hearth-logo.webp",
+    "logoAlt": "Olive Hearth Kitchen & Table",
+    "homeHref": "#home",
+    "homeAriaLabel": "Olive Hearth Home",
+    "leftNavAriaLabel": "Primary Left Navigation",
+    "rightNavAriaLabel": "Primary Right Navigation",
+    "mobileNavAriaLabel": "Mobile Navigation Drawer",
+    "openMenuAriaLabel": "Open navigation menu",
+    "closeMenuAriaLabel": "Close navigation menu",
+    "contactCta": {
+      "href": "#contact",
+      "label": "Contact Us"
+    },
+    "navLinks": [
+      {
+        "id": "home",
+        "href": "#home",
+        "label": "Home"
+      },
+      {
+        "id": "about",
+        "href": "#about",
+        "label": "About Us"
+      },
+      {
+        "id": "signature-dishes",
+        "href": "#signature-dishes",
+        "label": "Signature Dishes"
+      },
+      {
+        "id": "our-kitchen",
+        "href": "#our-kitchen",
+        "label": "Our Kitchen"
+      },
+      {
+        "id": "menus",
+        "href": "#menus",
+        "label": "Menus"
+      },
+      {
+        "id": "chefs-table",
+        "href": "#chefs-table",
+        "label": "Chef's Table"
+      },
+      {
+        "id": "food-gallery",
+        "href": "#food-gallery",
+        "label": "Food Gallery"
+      },
+      {
+        "id": "contact",
+        "href": "#contact",
+        "label": "Contact Us"
+      }
+    ],
+    "logoImage": "assets/images/olive-hearth-logo.webp",
+    "image": "assets/images/olive-hearth-logo.webp",
+    "scrollToTop": {
+      "ariaLabel": "Scroll back to top"
+    }
+  }
+}

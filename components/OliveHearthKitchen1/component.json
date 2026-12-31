@@ -1,0 +1,33 @@
+{
+  "key": "OliveHearthKitchen1",
+  "sectionType": "Why",
+  "folder": "why",
+  "name": "OliveHearthKitchen1",
+  "editorFields": [
+    "sectionId",
+    "cards"
+  ],
+  "defaultContent": {
+    "sectionId": "our-kitchen",
+    "cards": [
+      {
+        "id": "produce",
+        "eyebrow": "01 / SOURCING",
+        "title": "FRESH PRODUCE",
+        "image": "assets/images/kitchen-produce.webp",
+        "alt": "Basket of fresh seasonal vegetables and herbs",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      },
+      {
+        "id": "woodfire",
+        "eyebrow": "02 / TECHNIQUE",
+        "title": "WOOD FIRE",
+        "image": "assets/images/kitchen-fire.webp",
+        "alt": "Flames burning inside the Olive Hearth wood oven",
+        "ctaLabel": "Contact Us",
+        "ctaHref": "#contact"
+      }
+    ]
+  }
+}

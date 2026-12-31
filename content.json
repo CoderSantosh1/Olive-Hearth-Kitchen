@@ -1,0 +1,424 @@
+{
+  "sections": {
+    "Header": {
+      "OliveHearthHeader1": {
+        "logo": "assets/images/olive-hearth-logo.webp",
+        "logoAlt": "Olive Hearth Kitchen & Table",
+        "homeHref": "#home",
+        "homeAriaLabel": "Olive Hearth Home",
+        "leftNavAriaLabel": "Primary Left Navigation",
+        "rightNavAriaLabel": "Primary Right Navigation",
+        "mobileNavAriaLabel": "Mobile Navigation Drawer",
+        "openMenuAriaLabel": "Open navigation menu",
+        "closeMenuAriaLabel": "Close navigation menu",
+        "contactCta": {
+          "href": "#contact",
+          "label": "Contact Us"
+        },
+        "navLinks": [
+          {
+            "id": "home",
+            "href": "#home",
+            "label": "Home"
+          },
+          {
+            "id": "about",
+            "href": "#about",
+            "label": "About Us"
+          },
+          {
+            "id": "signature-dishes",
+            "href": "#signature-dishes",
+            "label": "Signature Dishes"
+          },
+          {
+            "id": "our-kitchen",
+            "href": "#our-kitchen",
+            "label": "Our Kitchen"
+          },
+          {
+            "id": "menus",
+            "href": "#menus",
+            "label": "Menus"
+          },
+          {
+            "id": "chefs-table",
+            "href": "#chefs-table",
+            "label": "Chef's Table"
+          },
+          {
+            "id": "food-gallery",
+            "href": "#food-gallery",
+            "label": "Food Gallery"
+          },
+          {
+            "id": "contact",
+            "href": "#contact",
+            "label": "Contact Us"
+          }
+        ],
+        "logoImage": "assets/images/olive-hearth-logo.webp",
+        "image": "assets/images/olive-hearth-logo.webp",
+        "scrollToTop": {
+          "ariaLabel": "Scroll back to top"
+        }
+      }
+    },
+    "Hero": {
+      "OliveHearthHero1": {
+        "sectionId": "home",
+        "ariaLabel": "Olive Hearth Restaurant Showcase",
+        "video": "assets/videos/hero-kitchen.mp4",
+        "videoType": "video/mp4"
+      }
+    },
+    "About": {
+      "OliveHearthAbout1": {
+        "sectionId": "about",
+        "eyebrow": "ABOUT US",
+        "titleLine1": "A TABLE FULL",
+        "titleLine2": "OF FLAVOUR",
+        "tagline": "Wood-fired cooking and seasonal produce since 2012.",
+        "description": "Every Olive Hearth plate is cooked to order in our open kitchen, bringing together slow-made sauces, hand-stretched dough and the warmth of a real wood fire for meals worth lingering over.",
+        "stats": [
+          {
+            "id": "years-serving",
+            "target": 12,
+            "suffix": "+",
+            "line1": "Years of",
+            "line2": "Cooking"
+          },
+          {
+            "id": "fresh-daily",
+            "target": 100,
+            "suffix": "%",
+            "line1": "Fresh",
+            "line2": "Daily"
+          },
+          {
+            "id": "menu-dishes",
+            "target": 60,
+            "suffix": "+",
+            "line1": "Signature",
+            "line2": "Dishes"
+          }
+        ],
+        "cta": {
+          "label": "RESERVE A TABLE",
+          "href": "#contact"
+        },
+        "images": {
+          "prep": {
+            "key": "assets/images/about-prep.webp",
+            "alt": "Olive Hearth chef plating dishes in the open kitchen"
+          },
+          "fire": {
+            "key": "assets/images/about-fire.webp",
+            "alt": "Chef tossing a pan over a high flame"
+          },
+          "dish": {
+            "key": "assets/images/about-dish.webp",
+            "alt": "A finished fine-dining plate being sauced at the pass"
+          }
+        }
+      }
+    },
+    "Showcase": {
+      "OliveHearthSignatures1": {
+        "sectionId": "signature-dishes",
+        "eyebrow": "FROM OUR KITCHEN",
+        "title": "SIGNATURE DISHES",
+        "autoPlayMs": 2800,
+        "controls": {
+          "prevAriaLabel": "Previous dish",
+          "nextAriaLabel": "Next dish"
+        },
+        "hoverAltSuffix": "served at the table",
+        "items": [
+          {
+            "id": "wood-fired-pizza",
+            "name": "Wood-Fired Margherita",
+            "subtitle": "San Marzano tomato, fresh mozzarella and basil",
+            "course": "Wood Oven",
+            "image": "assets/images/dish-pizza.webp",
+            "hoverImage": "assets/images/dish-pizza-hover.webp"
+          },
+          {
+            "id": "saffron-tagliatelle",
+            "name": "Saffron Tagliatelle",
+            "subtitle": "Hand-cut ribbons with crisp pancetta",
+            "course": "Fresh Pasta",
+            "image": "assets/images/dish-pasta.webp",
+            "hoverImage": "assets/images/dish-pasta-hover.webp"
+          },
+          {
+            "id": "charred-salmon",
+            "name": "Charred Atlantic Salmon",
+            "subtitle": "Crisp skin, seasonal greens and lemon butter",
+            "course": "From the Grill",
+            "image": "assets/images/dish-salmon.webp",
+            "hoverImage": "assets/images/dish-salmon-hover.webp"
+          },
+          {
+            "id": "flame-grilled-steak",
+            "name": "Flame-Grilled Sirloin",
+            "subtitle": "Sliced to share with herb butter",
+            "course": "From the Grill",
+            "image": "assets/images/dish-steak.webp",
+            "hoverImage": "assets/images/dish-steak-hover.webp"
+          },
+          {
+            "id": "wild-mushroom-risotto",
+            "name": "Wild Mushroom Risotto",
+            "subtitle": "Creamy arborio rice, parmesan and thyme",
+            "course": "Chef Special",
+            "image": "assets/images/dish-risotto.webp",
+            "hoverImage": "assets/images/dish-risotto-hover.webp"
+          },
+          {
+            "id": "garden-burrata",
+            "name": "Garden Burrata",
+            "subtitle": "Creamy burrata, heirloom tomatoes and basil oil",
+            "course": "Starters",
+            "image": "assets/images/dish-burrata.webp",
+            "hoverImage": "assets/images/dish-burrata-hover.webp"
+          },
+          {
+            "id": "dark-chocolate-torte",
+            "name": "Dark Chocolate Torte",
+            "subtitle": "Warm centre, sea salt and berries",
+            "course": "Desserts",
+            "image": "assets/images/dish-chocolate.webp",
+            "hoverImage": "assets/images/dish-chocolate-hover.webp"
+          }
+        ]
+      }
+    },
+    "Why": {
+      "OliveHearthKitchen1": {
+        "sectionId": "our-kitchen",
+        "cards": [
+          {
+            "id": "produce",
+            "eyebrow": "01 / SOURCING",
+            "title": "FRESH PRODUCE",
+            "image": "assets/images/kitchen-produce.webp",
+            "alt": "Basket of fresh seasonal vegetables and herbs",
+            "ctaLabel": "Contact Us",
+            "ctaHref": "#contact"
+          },
+          {
+            "id": "woodfire",
+            "eyebrow": "02 / TECHNIQUE",
+            "title": "WOOD FIRE",
+            "image": "assets/images/kitchen-fire.webp",
+            "alt": "Flames burning inside the Olive Hearth wood oven",
+            "ctaLabel": "Contact Us",
+            "ctaHref": "#contact"
+          }
+        ]
+      }
+    },
+    "Services": {
+      "OliveHearthMenus1": {
+        "sectionId": "menus",
+        "eyebrow": "WHEN TO VISIT",
+        "title": "OUR MENUS",
+        "items": [
+          {
+            "id": "lunch",
+            "title": "LONG LUNCH",
+            "image": "assets/images/menu-lunch.webp",
+            "alt": "Shared lunch plates on a wooden table"
+          },
+          {
+            "id": "dinner",
+            "title": "DINNER",
+            "image": "assets/images/menu-dinner.webp",
+            "alt": "Candle-lit dinner table at Olive Hearth"
+          },
+          {
+            "id": "brunch",
+            "title": "WEEKEND BRUNCH",
+            "image": "assets/images/menu-brunch.webp",
+            "alt": "Stack of brunch pancakes with fruit and cream"
+          }
+        ]
+      }
+    },
+    "Banner": {
+      "OliveHearthFeast1": {
+        "sectionId": "chefs-table",
+        "title": "CHEF'S TABLE",
+        "tagline": "Private Feasts & Celebrations",
+        "zoomScale": 2.4,
+        "image": "assets/images/chefs-table.webp",
+        "imageAlt": "Long candle-lit dining table set for a private feast",
+        "cta": {
+          "label": "BOOK THE TABLE",
+          "href": "#contact"
+        }
+      }
+    },
+    "Gallery": {
+      "OliveHearthPlates1": {
+        "sectionId": "food-gallery",
+        "eyebrow": "EXPLORE THE MENU",
+        "title": "FOOD GALLERY",
+        "panels": [
+          {
+            "id": "starters",
+            "title": "Starters",
+            "image": "assets/images/plate-starters.webp",
+            "alt": "Olive Hearth starters",
+            "hoverImage": "assets/images/plate-starters-hover.webp",
+            "hoverAlt": "Close look at our starters"
+          },
+          {
+            "id": "pizzas",
+            "title": "Pizzas",
+            "image": "assets/images/plate-pizzas.webp",
+            "alt": "Olive Hearth pizzas",
+            "hoverImage": "assets/images/plate-pizzas-hover.webp",
+            "hoverAlt": "Close look at our pizzas"
+          },
+          {
+            "id": "mains",
+            "title": "Mains",
+            "image": "assets/images/plate-mains.webp",
+            "alt": "Olive Hearth mains",
+            "hoverImage": "assets/images/plate-mains-hover.webp",
+            "hoverAlt": "Close look at our mains"
+          },
+          {
+            "id": "desserts",
+            "title": "Desserts",
+            "image": "assets/images/plate-desserts.webp",
+            "alt": "Olive Hearth desserts",
+            "hoverImage": "assets/images/plate-desserts-hover.webp",
+            "hoverAlt": "Close look at our desserts"
+          }
+        ]
+      }
+    },
+    "Contact": {
+      "OliveHearthContact1": {
+        "sectionId": "contact",
+        "eyebrow": "RESERVATIONS",
+        "title": "CONTACT",
+        "image": "assets/images/contact-dining-room.webp",
+        "imageAlt": "Warm Olive Hearth dining room with open kitchen",
+        "form": {
+          "nameLabel": "Name",
+          "namePlaceholder": "Name",
+          "emailLabel": "Email",
+          "emailPlaceholder": "Email",
+          "messageLabel": "Message",
+          "messagePlaceholder": "Date, time and number of guests",
+          "submitLabel": "SEND",
+          "successBadge": "Request Received",
+          "successGreetingPrefix": "Thank you,",
+          "successTextBefore": "Our Olive Hearth team will confirm your table",
+          "successTextAfter": "shortly.",
+          "resetLabel": "Send Another"
+        }
+      }
+    },
+    "Footer": {
+      "OliveHearthFooter1": {
+        "logo": "assets/images/olive-hearth-logo.webp",
+        "logoAlt": "Olive Hearth Kitchen & Table",
+        "homeHref": "#home",
+        "homeAriaLabel": "Olive Hearth Home",
+        "description": "Wood-fired pizzas, fresh pasta and seasonal plates cooked in our open kitchen and served with easy hospitality since 2012.",
+        "socialAriaPrefix": "Olive Hearth",
+        "socialLinks": [
+          {
+            "id": "instagram",
+            "label": "Instagram",
+            "href": "https://instagram.com",
+            "icon": "instagram"
+          },
+          {
+            "id": "facebook",
+            "label": "Facebook",
+            "href": "https://facebook.com",
+            "icon": "facebook"
+          },
+          {
+            "id": "youtube",
+            "label": "YouTube",
+            "href": "https://youtube.com",
+            "icon": "youtube"
+          },
+          {
+            "id": "twitter",
+            "label": "Twitter",
+            "href": "https://x.com",
+            "icon": "twitter"
+          }
+        ],
+        "exploreTitle": "Explore",
+        "exploreLinks": [
+          {
+            "id": "footer-home",
+            "href": "#home",
+            "label": "Home"
+          },
+          {
+            "id": "footer-about",
+            "href": "#about",
+            "label": "About Us"
+          },
+          {
+            "id": "footer-signature-dishes",
+            "href": "#signature-dishes",
+            "label": "Signature Dishes"
+          },
+          {
+            "id": "footer-our-kitchen",
+            "href": "#our-kitchen",
+            "label": "Our Kitchen"
+          }
+        ],
+        "copyrightPrefix": "Copyright ©",
+        "copyrightCompany": "Olive Hearth Kitchen & Table. All Rights Reserved.",
+        "designedByPrefix": "Designed by",
+        "designedByName": "Lestow",
+        "designedByHref": "https://lestow.com",
+        "logoImage": "assets/images/olive-hearth-logo.webp",
+        "image": "assets/images/olive-hearth-logo.webp",
+        "brand": {
+          "phone": "+10000000000",
+          "email": "info@xyz.com",
+          "emailHref": "mailto:info@xyz.com",
+          "fullAddress": "725 Fifth Avenue, Suite 1400, New York, NY 10022, USA"
+        },
+        "menuTitle": "Dine",
+        "menuLinks": [
+          {
+            "id": "footer-menus",
+            "href": "#menus",
+            "label": "Menus"
+          },
+          {
+            "id": "footer-chefs-table",
+            "href": "#chefs-table",
+            "label": "Chef's Table"
+          },
+          {
+            "id": "footer-food-gallery",
+            "href": "#food-gallery",
+            "label": "Food Gallery"
+          },
+          {
+            "id": "footer-contact",
+            "href": "#contact",
+            "label": "Contact Us"
+          }
+        ],
+        "visitTitle": "Visit Us"
+      }
+    }
+  }
+}

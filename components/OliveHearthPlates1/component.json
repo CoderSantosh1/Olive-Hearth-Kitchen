@@ -1,0 +1,51 @@
+{
+  "key": "OliveHearthPlates1",
+  "sectionType": "Gallery",
+  "folder": "gallery",
+  "name": "OliveHearthPlates1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "panels"
+  ],
+  "defaultContent": {
+    "sectionId": "food-gallery",
+    "eyebrow": "EXPLORE THE MENU",
+    "title": "FOOD GALLERY",
+    "panels": [
+      {
+        "id": "starters",
+        "title": "Starters",
+        "image": "assets/images/plate-starters.webp",
+        "alt": "Olive Hearth starters",
+        "hoverImage": "assets/images/plate-starters-hover.webp",
+        "hoverAlt": "Close look at our starters"
+      },
+      {
+        "id": "pizzas",
+        "title": "Pizzas",
+        "image": "assets/images/plate-pizzas.webp",
+        "alt": "Olive Hearth pizzas",
+        "hoverImage": "assets/images/plate-pizzas-hover.webp",
+        "hoverAlt": "Close look at our pizzas"
+      },
+      {
+        "id": "mains",
+        "title": "Mains",
+        "image": "assets/images/plate-mains.webp",
+        "alt": "Olive Hearth mains",
+        "hoverImage": "assets/images/plate-mains-hover.webp",
+        "hoverAlt": "Close look at our mains"
+      },
+      {
+        "id": "desserts",
+        "title": "Desserts",
+        "image": "assets/images/plate-desserts.webp",
+        "alt": "Olive Hearth desserts",
+        "hoverImage": "assets/images/plate-desserts-hover.webp",
+        "hoverAlt": "Close look at our desserts"
+      }
+    ]
+  }
+}

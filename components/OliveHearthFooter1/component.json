@@ -1,0 +1,119 @@
+{
+  "key": "OliveHearthFooter1",
+  "sectionType": "Footer",
+  "folder": "footer",
+  "name": "OliveHearthFooter1",
+  "editorFields": [
+    "logo",
+    "logoAlt",
+    "homeHref",
+    "homeAriaLabel",
+    "description",
+    "socialAriaPrefix",
+    "socialLinks",
+    "exploreTitle",
+    "exploreLinks",
+    "menuTitle",
+    "menuLinks",
+    "visitTitle",
+    "copyrightPrefix",
+    "copyrightCompany",
+    "logoImage",
+    "image",
+    "brand"
+  ],
+  "defaultContent": {
+    "logo": "assets/images/olive-hearth-logo.webp",
+    "logoAlt": "Olive Hearth Kitchen & Table",
+    "homeHref": "#home",
+    "homeAriaLabel": "Olive Hearth Home",
+    "description": "Wood-fired pizzas, fresh pasta and seasonal plates cooked in our open kitchen and served with easy hospitality since 2012.",
+    "socialAriaPrefix": "Olive Hearth",
+    "socialLinks": [
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "href": "https://instagram.com",
+        "icon": "instagram"
+      },
+      {
+        "id": "facebook",
+        "label": "Facebook",
+        "href": "https://facebook.com",
+        "icon": "facebook"
+      },
+      {
+        "id": "youtube",
+        "label": "YouTube",
+        "href": "https://youtube.com",
+        "icon": "youtube"
+      },
+      {
+        "id": "twitter",
+        "label": "Twitter",
+        "href": "https://x.com",
+        "icon": "twitter"
+      }
+    ],
+    "exploreTitle": "Explore",
+    "exploreLinks": [
+      {
+        "id": "footer-home",
+        "href": "#home",
+        "label": "Home"
+      },
+      {
+        "id": "footer-about",
+        "href": "#about",
+        "label": "About Us"
+      },
+      {
+        "id": "footer-signature-dishes",
+        "href": "#signature-dishes",
+        "label": "Signature Dishes"
+      },
+      {
+        "id": "footer-our-kitchen",
+        "href": "#our-kitchen",
+        "label": "Our Kitchen"
+      }
+    ],
+    "copyrightPrefix": "Copyright ©",
+    "copyrightCompany": "Olive Hearth Kitchen & Table. All Rights Reserved.",
+    "designedByPrefix": "Designed by",
+    "designedByName": "Lestow",
+    "designedByHref": "https://lestow.com",
+    "logoImage": "assets/images/olive-hearth-logo.webp",
+    "image": "assets/images/olive-hearth-logo.webp",
+    "brand": {
+      "phone": "+10000000000",
+      "email": "info@xyz.com",
+      "emailHref": "mailto:info@xyz.com",
+      "fullAddress": "725 Fifth Avenue, Suite 1400, New York, NY 10022, USA"
+    },
+    "menuTitle": "Dine",
+    "menuLinks": [
+      {
+        "id": "footer-menus",
+        "href": "#menus",
+        "label": "Menus"
+      },
+      {
+        "id": "footer-chefs-table",
+        "href": "#chefs-table",
+        "label": "Chef's Table"
+      },
+      {
+        "id": "footer-food-gallery",
+        "href": "#food-gallery",
+        "label": "Food Gallery"
+      },
+      {
+        "id": "footer-contact",
+        "href": "#contact",
+        "label": "Contact Us"
+      }
+    ],
+    "visitTitle": "Visit Us"
+  }
+}

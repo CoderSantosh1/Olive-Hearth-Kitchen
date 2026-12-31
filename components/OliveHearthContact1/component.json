@@ -1,0 +1,35 @@
+{
+  "key": "OliveHearthContact1",
+  "sectionType": "Contact",
+  "folder": "contact",
+  "name": "OliveHearthContact1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "image",
+    "imageAlt",
+    "form"
+  ],
+  "defaultContent": {
+    "sectionId": "contact",
+    "eyebrow": "RESERVATIONS",
+    "title": "CONTACT",
+    "image": "assets/images/contact-dining-room.webp",
+    "imageAlt": "Warm Olive Hearth dining room with open kitchen",
+    "form": {
+      "nameLabel": "Name",
+      "namePlaceholder": "Name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "Email",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Date, time and number of guests",
+      "submitLabel": "SEND",
+      "successBadge": "Request Received",
+      "successGreetingPrefix": "Thank you,",
+      "successTextBefore": "Our Olive Hearth team will confirm your table",
+      "successTextAfter": "shortly.",
+      "resetLabel": "Send Another"
+    }
+  }
+}

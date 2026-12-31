@@ -1,0 +1,66 @@
+{
+  "key": "OliveHearthAbout1",
+  "sectionType": "About",
+  "folder": "about",
+  "name": "OliveHearthAbout1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "titleLine1",
+    "titleLine2",
+    "tagline",
+    "description",
+    "stats",
+    "cta",
+    "images"
+  ],
+  "defaultContent": {
+    "sectionId": "about",
+    "eyebrow": "ABOUT US",
+    "titleLine1": "A TABLE FULL",
+    "titleLine2": "OF FLAVOUR",
+    "tagline": "Wood-fired cooking and seasonal produce since 2012.",
+    "description": "Every Olive Hearth plate is cooked to order in our open kitchen, bringing together slow-made sauces, hand-stretched dough and the warmth of a real wood fire for meals worth lingering over.",
+    "stats": [
+      {
+        "id": "years-serving",
+        "target": 12,
+        "suffix": "+",
+        "line1": "Years of",
+        "line2": "Cooking"
+      },
+      {
+        "id": "fresh-daily",
+        "target": 100,
+        "suffix": "%",
+        "line1": "Fresh",
+        "line2": "Daily"
+      },
+      {
+        "id": "menu-dishes",
+        "target": 60,
+        "suffix": "+",
+        "line1": "Signature",
+        "line2": "Dishes"
+      }
+    ],
+    "cta": {
+      "label": "RESERVE A TABLE",
+      "href": "#contact"
+    },
+    "images": {
+      "prep": {
+        "key": "assets/images/about-prep.webp",
+        "alt": "Olive Hearth chef plating dishes in the open kitchen"
+      },
+      "fire": {
+        "key": "assets/images/about-fire.webp",
+        "alt": "Chef tossing a pan over a high flame"
+      },
+      "dish": {
+        "key": "assets/images/about-dish.webp",
+        "alt": "A finished fine-dining plate being sauced at the pass"
+      }
+    }
+  }
+}

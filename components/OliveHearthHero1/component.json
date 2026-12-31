@@ -1,0 +1,18 @@
+{
+  "key": "OliveHearthHero1",
+  "sectionType": "Hero",
+  "folder": "hero",
+  "name": "OliveHearthHero1",
+  "editorFields": [
+    "sectionId",
+    "ariaLabel",
+    "video",
+    "videoType"
+  ],
+  "defaultContent": {
+    "sectionId": "home",
+    "ariaLabel": "Olive Hearth Restaurant Showcase",
+    "video": "assets/videos/hero-kitchen.mp4",
+    "videoType": "video/mp4"
+  }
+}

@@ -1,0 +1,9 @@
+Lestow Theme Upload package
+Template key: olive-hearth-restaurant-20261231160000
+Theme: Olive Hearth Kitchen & Table (category: restaurant-food)
+
+Contents: assets/ components/ lib/ content.json theme.json
+Upload: ZIP these files and upload at /admin/theme-upload
+
+Photos: Unsplash (Unsplash License). Hero video: Mixkit (Mixkit Free License).
+Phone and email are placeholders (+10000000000, info@xyz.com).

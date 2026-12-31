@@ -1,0 +1,37 @@
+{
+  "key": "OliveHearthMenus1",
+  "sectionType": "Services",
+  "folder": "services",
+  "name": "OliveHearthMenus1",
+  "editorFields": [
+    "sectionId",
+    "eyebrow",
+    "title",
+    "items"
+  ],
+  "defaultContent": {
+    "sectionId": "menus",
+    "eyebrow": "WHEN TO VISIT",
+    "title": "OUR MENUS",
+    "items": [
+      {
+        "id": "lunch",
+        "title": "LONG LUNCH",
+        "image": "assets/images/menu-lunch.webp",
+        "alt": "Shared lunch plates on a wooden table"
+      },
+      {
+        "id": "dinner",
+        "title": "DINNER",
+        "image": "assets/images/menu-dinner.webp",
+        "alt": "Candle-lit dinner table at Olive Hearth"
+      },
+      {
+        "id": "brunch",
+        "title": "WEEKEND BRUNCH",
+        "image": "assets/images/menu-brunch.webp",
+        "alt": "Stack of brunch pancakes with fruit and cream"
+      }
+    ]
+  }
+}
