@@ -234,25 +234,25 @@ export function resolveThemeUploadAssetKey(): string {
     }
   }
   return (
-    process.env.NEXT_PUBLIC_FOOD_THEME_KEY?.trim() || "olive-hearth-restaurant-20261231160000"
+    process.env.NEXT_PUBLIC_OLIVE_HEARTH_THEME_KEY?.trim() || "olive-hearth-restaurant-20261231160000"
   );
 }
 
 /** @deprecated use resolveThemeUploadAssetKey */
-export function resolveFoodThemeKey(): string {
+export function resolveOliveHearthThemeKey(): string {
   return resolveThemeUploadAssetKey();
 }
 
-export function foodAssetBase(themeKey?: string) {
+export function oliveHearthAssetBase(themeKey?: string) {
   const key = (themeKey || resolveThemeUploadAssetKey()).trim();
   return `${S3_THEMES}/${key}/assets`;
 }
 
 /** Alias — Theme Upload (any category) asset base */
-export const themeUploadAssetBase = foodAssetBase;
+export const themeUploadAssetBase = oliveHearthAssetBase;
 
-/** @deprecated use foodAssetBase() — kept for older imports */
-export const FOOD_ASSET_BASE = foodAssetBase(
+/** @deprecated use oliveHearthAssetBase() — kept for older imports */
+export const OLIVE_HEARTH_ASSET_BASE = oliveHearthAssetBase(
   "olive-hearth-restaurant-20261231160000",
 );
 
@@ -276,18 +276,18 @@ export function rewriteLocalThemeUploadUrl(url: string): string {
 }
 
 /** Map package paths like `/banner/hero.webp` → public S3 URL for active theme key. */
-export function foodAsset(path: string | undefined | null) {
+export function oliveHearthAsset(path: string | undefined | null) {
   const raw = String(path || "").trim();
   if (!raw) return "";
   if (/^(data:|blob:)/i.test(raw)) return raw;
   if (/^https?:/i.test(raw)) return rewriteLocalThemeUploadUrl(raw);
   const cleaned = raw.replace(/^\.\//, "").replace(/^\/+/, "");
   const segments = cleaned.split("/").map((part) => encodeURIComponent(part));
-  return `${foodAssetBase()}/${segments.join("/")}`;
+  return `${oliveHearthAssetBase()}/${segments.join("/")}`;
 }
 
 /** Alias for Theme Upload (wedding / restaurant / …) */
-export const themeUploadAsset = foodAsset;
+export const themeUploadAsset = oliveHearthAsset;
 
 /** True when preview/editor URL has a Theme Upload template key. */
 export function isThemeUploadAssetContext(): boolean {
@@ -308,7 +308,7 @@ export function isThemeUploadAssetContext(): boolean {
 }
 
 /** @deprecated use isThemeUploadAssetContext */
-export function isFoodThemeContext(): boolean {
+export function isOliveHearthThemeContext(): boolean {
   return isThemeUploadAssetContext();
 }
 

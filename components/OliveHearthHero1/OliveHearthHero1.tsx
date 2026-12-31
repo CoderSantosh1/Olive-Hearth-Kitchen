@@ -30,7 +30,7 @@ function ensureOliveHearthTheme() {
   style.textContent = "[data-site-theme-root]{font-family:var(--font-body,Manrope,system-ui,sans-serif);color:var(--foreground,#F7F1E3);background:var(--hero-bg,#14120C)}[data-site-theme-root] h1,[data-site-theme-root] h2,[data-site-theme-root] h3,[data-site-theme-root] h4,[data-site-theme-root] h5,[data-site-theme-root] h6{font-family:var(--font-heading,'DM Serif Display',Georgia,serif)}";
   document.head.appendChild(style);
 }
-import { mapThemeUploadAssetsInData } from "../../../lib/foodThemeAssets";
+import { mapThemeUploadAssetsInData } from "../../../lib/oliveHearthAssets";
 function normalizePackMedia(value: any): any {
   if (typeof value === "string") {
     const t = value.trim();
@@ -83,7 +83,6 @@ function MotionProvider({ children }: MotionProviderProps) {
 
 
 import React from "react";
-import { motion } from "framer-motion";
 
 function HeroSection() {
   const videoSrc = getVideoSrc(live.hero.video);
@@ -109,26 +108,8 @@ function HeroSection() {
       className="relative w-full scroll-mt-0 h-[54dvh] sm:h-[66dvh] md:h-[76dvh] lg:h-dvh min-h-[320px] sm:min-h-[420px] lg:min-h-[600px] max-h-[560px] sm:max-h-[680px] lg:max-h-[900px] pt-[54px] sm:pt-[60px] xl:pt-20 bg-[#000000] overflow-hidden flex items-center justify-center"
     >
       {/* Hero video stage */}
-      <motion.div
-        initial={{ opacity: 0, scale: 1.04 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
-        className="w-full max-w-[1600px] mx-auto h-full flex items-center justify-center overflow-hidden"
-      >
-        <motion.div
-          className="w-full h-full flex items-center justify-center will-change-transform"
-          animate={{
-            scale: [1.08, 1.48, 1.56, 1.04, 1.46, 1.24, 1.08],
-            x: ["-10%", "12%", "-14%", "8%", "-11%", "10%", "-10%"],
-            y: ["4%", "-7%", "7%", "-5%", "6%", "-6%", "4%"],
-          }}
-          transition={{
-            duration: 20,
-            repeat: Infinity,
-            ease: "easeInOut",
-            times: [0, 0.16, 0.34, 0.52, 0.7, 0.86, 1],
-          }}
-        >
+      <div className="w-full max-w-[1600px] mx-auto h-full flex items-center justify-center overflow-hidden">
+        <div className="w-full h-full flex items-center justify-center">
           <video
             ref={videoRef}
             key={videoSrc}
@@ -143,12 +124,12 @@ function HeroSection() {
             data-editor-media-type="video"
             data-editor-media-overlay="show"
             data-editor-media-src={videoSrc}
-            className="w-full h-full object-contain object-center brightness-105 contrast-110 saturate-105"
+            className="w-full h-full object-cover object-center brightness-105 contrast-110 saturate-105"
           >
             <source src={videoSrc} data-editor-media data-editor-media-type="video" data-editor-media-overlay="show" data-editor-media-src={videoSrc} type={live.hero.videoType || "video/mp4"} />
           </video>
-        </motion.div>
-      </motion.div>
+        </div>
+      </div>
 
       {/* Bottom gold divider */}
       <div
